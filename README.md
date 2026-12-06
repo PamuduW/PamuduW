@@ -2,7 +2,7 @@
 
 DevOps engineer working on CI/CD pipelines, release engineering, and cloud automation.
 
-I'm a DevOps Engineer Intern at IFS R&D, working on the release pipelines for an enterprise cloud product. I like automation that is safe to rerun, checks its own output, and stays easy for the next engineer to maintain. Outside work I build open-source tooling for Linux/WSL setup and AI coding agents.
+I'm an Associate DevOps Engineer at IFS. Before that, I spent 18 months as a DevOps Engineer Intern at IFS R&D, working on the release pipelines for an enterprise cloud product. I like automation that is safe to rerun, checks its own output, and stays easy for the next engineer to maintain. Outside work I build open-source tooling for Linux/WSL setup and AI coding agents.
 
 ## What I work with
 
